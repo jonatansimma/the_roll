@@ -32,6 +32,6 @@ Follow the evidence chain: **requirements → evaluation → prototype revision 
 - [Tests](tests/README.md) — reusable procedures, actual runs, measurements, and field notes.
 - [Decisions](docs/decisions.md) — decision status, rationale, and supporting evidence.
 - [Illustrative target structure](docs/target_structure.md) — examples only; not a statement of completed work.
-- [Contributor/agent rules](AGENTS.md) — documentation ownership and the mandatory agent branch policy.
+- [Contributor/agent rules](AGENTS.md) — documentation ownership and the Git and branch policy.
 
-The repository's `main` branch is the source of canonical project state. Agent-authored changes on `agent_main` remain proposals until a human incorporates them into `main`.
+The repository's `main` branch is the source of canonical project state. Unmerged changes remain proposals until incorporated into `main`; follow the [Git and branch policy](AGENTS.md#git-and-branch-policy) for commits and integration.
