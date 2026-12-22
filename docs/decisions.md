@@ -2,7 +2,7 @@
 
 Record engineering choices **and the reason for each choice**, with references to evaluations, exact prototype builds, and test evidence. Keep approved decisions, proposed changes, and untested hypotheses distinct. This register owns the decision rationale; source documents retain detailed implementation and results.
 
-**Canonical-status reminder:** entries added on `agent_main` are proposed repository changes until a human incorporates them into `main`. A decision agreed in conversation alone is not yet established on `main`.
+**Canonical-status reminder:** entries on temporary branches are proposed repository changes until incorporated into `main`. Follow the [Git and branch policy](../AGENTS.md#git-and-branch-policy). A decision agreed in conversation alone is not yet established on `main`.
 
 ## DEC001 — Microcontroller-based control
 
